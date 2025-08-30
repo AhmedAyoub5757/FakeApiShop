@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📦 Products Filter App (Next.js)
 
-## Getting Started
+A simple Next.js App Router project that demonstrates how to implement:
 
-First, run the development server:
+🔍 Search (by product title)
 
-```bash
+🏷️ Filter by Category
+
+↕ Sort by Price
+
+⚡ Hybrid Rendering → Server Components fetch & filter data, Client Components handle UI controls
+
+Data is fetched from the Fake Store API
+.
+
+🚀 Features
+
+Uses Next.js 13+ App Router
+
+Implements URL-based filters with searchParams
+
+Fully SEO-friendly (filters applied server-side)
+
+Responsive grid layout with TailwindCSS
+
+Shareable URLs (filters persist in the query string)
+
+Example:
+
+/products?search=shirt&category=men's clothing&sort=price_desc
+
+📂 Project Structure
+
+app/
+ ├── products/
+ │    ├── page.js        # Server Component → fetches & filters products
+ │    ├── Filters.js     # Client Component → UI for search, category, sort
+
+
+
+⚙️ Installation & Setup
+
+Clone the repository:
+git clone https://github.com/your-username/products-filter-app.git
+cd products-filter-app
+
+Install dependencies:
+npm install
+
+Run the dev server:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000/products in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🖼️ UI Overview
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Search Bar → Filters products by title (live search).
 
-## Learn More
+Category Dropdown → Filters by category (electronics, jewelery, men's clothing, women's clothing).
 
-To learn more about Next.js, take a look at the following resources:
+Sort Dropdown → Sorts products by price ascending or descending.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Products Grid → Responsive, shows image, title, and price.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🔧 Tech Stack
 
-## Deploy on Vercel
+Next.js 13+ (App Router)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+React
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Tailwind CSS
+
+Fake Store API
+
+📌 Notes
+
+Filtering & sorting logic runs on the server component (page.js) for performance and SEO.
+
+The client component (Filters.js) handles interactivity and updates searchParams in the URL.
+
+Only the /products route is implemented.
+
+📜 License
+
+This project is open-source and free to use.
+
+Ahmed Ayoub
